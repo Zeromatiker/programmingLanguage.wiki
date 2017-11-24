@@ -29,7 +29,7 @@ A function is invoked like everywhere else.
 
 
 ## Alternative forms
-options that may be replace the current idea
+options that may replace the current idea
 
     f := (a, b){
         do("something", a, b)
