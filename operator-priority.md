@@ -1,6 +1,7 @@
 top operators get executed first
 
 * `!`, `-`
+* `..`
 * `**`
 * `*`, `/`
 * `+`, `-`
@@ -8,5 +9,5 @@ top operators get executed first
 * `<`, `>`, `<=`, `>=`, `==`, `!=`
 * `,`
 * `?:`, `!:`
-* `=`, `:=`
 * `:`
+* `=`, `:=`
