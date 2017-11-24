@@ -15,5 +15,10 @@ Numbers like `0`, `1`, `42`, `-9000`, `0.1` con be written just like that. They 
 maybe just two predefined vars: `false := 0` and `true := 1`.
 
 ## Array / Tupel
+    // e.g.
+    a := 1,4,9,4,1
+    asdf := ("yolo","swag","gemo")
 
 ## Set
+    allowedInput := {"yes","y","no","n"}
+    int := -infinity..infinity // ?
