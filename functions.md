@@ -11,9 +11,10 @@ By default they are anonymous but can be used to declare a variable, which rende
 
 **add :=** `a, b: a+b`
 
-## return value
-The return point of a function is indicated by `=>`, it returns the result of the operation in that line.
+## return
+The return point of a function is indicated by `=>` for named functions and `->` for anonymous ones, it returns the result of the operation in that line. The `->` return type can be stacked like `-->` or `----->` to return out of higher order functions (or loops).
 Single line functions return the result of the operation automatically.
+
 
     f := x, y:
         a := x**2 + y**2
