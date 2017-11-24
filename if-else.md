@@ -28,7 +28,7 @@ The _if `this` do `that`_ statement is written like this:
 
     // e.g.
     x = getInput()
-    isZero = x == 0 ?: 1 !: 0
+    isZero := x == 0 ?: 1 !: 0
     
     // order of operation
-    isZero = ( (x == 0) ?: 1 !? 0 )
+    isZero := ( (x == 0) ?: 1 !? 0 )
