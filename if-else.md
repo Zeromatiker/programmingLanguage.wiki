@@ -27,7 +27,7 @@ The _if `this` do `that`_ statement is written like this:
 ## assignment
 
     // e.g.
-    x = getInput()
+    x := getInput()
     isZero := x == 0 ?: 1 !: 0
     
     // order of operation
