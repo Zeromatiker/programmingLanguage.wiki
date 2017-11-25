@@ -12,3 +12,4 @@
 ## domain
     a@{0..1000} := 123
     b@{"asdf", "yolo"} = "yolo"
+    someNumber@int = 123
