@@ -18,7 +18,7 @@ changing them work the same way:
     newPerson.name = "Bob"
     newPerson2.age = 42
 
-to change values at once you can use:
+to change multiple values at once you can use:
     
     // e.g.
     newPerson.
