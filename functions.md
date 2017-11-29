@@ -29,6 +29,8 @@ A function is invoked like everywhere else.
 
 
 ## Operators as functions
+you can create (new) functions using existing operators
+
     add = +
     result = add(1,2) // == 3
 
@@ -40,3 +42,7 @@ A function is invoked like everywhere else.
 
     over9000 = >9000
     result = over9000(9001) // true
+
+or use operators as functions arguments
+
+    numbers = (0,1,2).map(+1) // (1,2,3)
