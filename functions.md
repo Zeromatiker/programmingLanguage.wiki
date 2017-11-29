@@ -28,19 +28,15 @@ A function is invoked like everywhere else.
     f(a, b)
 
 
-## Alternative forms
-options that may replace the current idea
+## Operators as functions
+    add = +
+    result = add(1,2) // == 3
 
-    f := (a, b){
-        do("something", a, b)
-        => "asdf"
-    }
-    f2 := (x){x**2}
+    equals = ==
+    result = equals(1,2) // false
 
-or
+    addLife = +42
+    result = addLife(100) // == 142
 
-    f := a, b =>
-        do("something", a, b)
-        => "asdf"
-    
-    f := x => x**2
+    over9000 = >9000
+    result = over9000(9001) // true
