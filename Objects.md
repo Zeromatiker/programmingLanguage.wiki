@@ -3,8 +3,8 @@ everything is an object. For example `42` is an object of type `@Number`, while 
 
 Btw, you can create your own object types.
 
-## new instance
-to create a new instace of an object (=variable) use:
+## new object
+to create a new object of a certain type use:
 
     newNumber := @Number(42)  // same as newNumber := 42
     newNatNum := @Number.N(42)  // an only be in the range 1..
