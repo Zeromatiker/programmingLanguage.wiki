@@ -4,7 +4,8 @@
 ### [[Objects|Objects]]
 * [[Data Types|Data Types]]
 * [[Variables|Variables]]
-* [[Sets|Sets]]
+* [[Char|Char]]
+* [[Set|Set]]
 
 ### [[Functions|Functions]]
 * [[Operators|Operators]]
