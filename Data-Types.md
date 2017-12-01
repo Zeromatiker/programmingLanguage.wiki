@@ -1,11 +1,8 @@
-All data types are Objects. The type of an object has an `@` in front of its name.
-
 Here is a list of predefined object types
 
 ## @Number
 Numbers like `0`, `1`, `42`, `-9000`, `0.1` con be written just like that. They are supported by all the main operators like `+`, `*`, ...
 
-    // e.g.
     x = 5 * 42 - 4 * 42
     y = x / 42 - 1
     z = (x-y)**2 / 42
@@ -25,5 +22,7 @@ maybe just two predefined vars: `false := 0` and `true := 1`.
     asdf := ("yolo","swag","gemo")
 
 ## @[[Set|Sets]]
+somehow like Object types
+
     allowedInput := {"yes","y","no","n"}
-    int := -infinity..infinity // ?
+    natNums := {1..}
