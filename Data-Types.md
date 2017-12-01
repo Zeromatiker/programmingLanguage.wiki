@@ -11,7 +11,7 @@ Numbers like `0`, `1`, `42`, `-9000`, `0.1` con be written just like that. They 
 ### @String
     str := "adsf"
 
-### @Char
+### @[[Char|Char]]
     c := 'x'
 
 ### @Boolean
@@ -21,7 +21,7 @@ maybe just two predefined vars: `false := 0` and `true := 1`.
     a := 1,4,9,4,1
     asdf := ("yolo","swag","gemo")
 
-### [[@Set|Sets]]
+### [[@Set|Set]]
 somehow like Object types
 
     allowedInput := {"yes","y","no","n"}
