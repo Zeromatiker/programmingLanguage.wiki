@@ -21,7 +21,7 @@ maybe just two predefined vars: `false := 0` and `true := 1`.
     a := 1,4,9,4,1
     asdf := ("yolo","swag","gemo")
 
-## @[[Set|Sets]]
+## [[@Set|Sets]]
 somehow like Object types
 
     allowedInput := {"yes","y","no","n"}
