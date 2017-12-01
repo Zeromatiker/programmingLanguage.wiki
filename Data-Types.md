@@ -11,7 +11,7 @@ Numbers like `0`, `1`, `42`, `-9000`, `0.1` con be written just like that. They 
 ### @String
     str := "adsf"
 
-### @[[Char|Char]]
+### [[@Char|Char]]
     c := 'x'
 
 ### @Boolean
