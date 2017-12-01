@@ -1,4 +1,4 @@
-use @ for all Objects/Classes/?
+## use @ for all Objects/Classes/?
 
     // new asdf object
     fdsa@asdf
@@ -8,3 +8,21 @@ use @ for all Objects/Classes/?
 
     // @Object is not necessary if type of new var/object is clear
     rewq := qwer
+
+
+## A space between two objects/vars/strings/numbers/... calls the concatenation operator
+    
+    a := "asdf" "fdsa" // == "asdffdsa"
+    b := "1: " 42 ", 2: " (1,2,3) ", end" // == "1: 42, 2: (1,2,3), end"
+    c := 123 456 // == 12356
+
+
+## Object type char
+use single quote to create
+
+    c := '1' // == @char('1')
+    str := 'a' 'b' 'c'
+    cArr := '1', '2', '3'
+
+
+
