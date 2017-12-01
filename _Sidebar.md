@@ -7,6 +7,7 @@
 * [[Variables|Variables]]
 * [[Char|Char]]
 * [[Set|Set]]
+* [[Array|Array]]
 
 ### [[Functions|Functions]]
 * [[Operators|Operators]]
