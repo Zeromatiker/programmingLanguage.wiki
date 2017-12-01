@@ -7,21 +7,23 @@ to create a new instace of an object (=variable) use:
     #newPerson := @Person("some name", 30, "some address")
     newPerson = @Person("new name", 31, "new address")
 
+to predefine the type of the new object, before it gets any value assigned use:
+
+    someNatNum@Number.N = 123
+
+
 ## access and change values
 use a '.' to assess the values of an object(-instance):
 
-    // e.g.
     currentName := newPerson.name
 
 changing them works the same way:
 
-    // e.g.
     newPerson.name = "Bob"
     newPerson2.age = 42
 
 to change multiple values at once you can use:
     
-    // e.g.
     newPerson.
         name = "Alice"
         age = 20
@@ -30,7 +32,6 @@ to change multiple values at once you can use:
 
 ## creating new Object templates / classes
 
-    // e.g.
     @Person.
         prototype := Object
         type := @String("Person") // := "Person" would have been the same, but shorter
