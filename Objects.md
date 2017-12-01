@@ -4,7 +4,7 @@ everything is an object. For example `42` is an object of type `@Number`, while 
 Btw, you can create your own object types.
 
 ## new object
-to create a new object of a certain type (==[variable](https://github.com/Zeromatiker/programmingLanguage/wiki/variables)) use:
+to create a new object of a certain type (in other words a new [variable](https://github.com/Zeromatiker/programmingLanguage/wiki/variables)) use:
 
     newNumber := @Number(42)  // same as newNumber := 42
     newNatNum := @Number.N(42)  // an only be in the range 1..
