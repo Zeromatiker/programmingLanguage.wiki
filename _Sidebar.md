@@ -1,0 +1,16 @@
+[[Home|Home]]
+[[uncategorized ideas|uncategorized ideas]]
+
+[[Objects|Objects]]
+* [[Data Types|Data Types]]
+* [[Variables|Variables]]
+* [[Sets|Sets]]
+
+[[Functions|Functions]]
+* [[Operators|Operators]]
+* [[operator priority|operator priority]]
+[[if else|if else]]
+
+[[version|management]]
+
+[[old ideas|old ideas]]
