@@ -1,3 +1,5 @@
+# NEW
+
 ## use @ for all Objects/Classes/?
 
     // new asdf object
@@ -25,5 +27,4 @@ use single quote to create
     str := 'a' 'b' 'c'
     cArr := '1', '2', '3'
 
-
-
+# done
