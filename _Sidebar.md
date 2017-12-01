@@ -1,18 +1,18 @@
-**[[Home|Home]]**
+### [[Home|Home]]
+* [[uncategorized ideas|uncategorized ideas]]
 
-[[uncategorized ideas|uncategorized ideas]]
-
-**[[Objects|Objects]]**
+### [[Objects|Objects]]
 * [[Data Types|Data Types]]
 * [[Variables|Variables]]
 * [[Sets|Sets]]
 
-**[[Functions|Functions]]**
+### [[Functions|Functions]]
 * [[Operators|Operators]]
 * [[operator priority|operator priority]]
 
-[[if else|if else]]
+### [[if else|if else]]
 
-[[version management|version management]]
-
-[[old ideas|old ideas]]
+### Other
+* [[if else|if else]]
+* [[version management|version management]]
+* [[old ideas|old ideas]]
