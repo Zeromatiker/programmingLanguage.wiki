@@ -1,3 +1,8 @@
+# Objects
+everything is an object. For example `42` is an object of type `@Number`, while "asdf" is an object of type `@String`. Every object has at least one parent object, typically `@Object`. `@Object` hast @null as a parent, which repesents nothing, like in other programming languages. This object system is inspired by the JavaScript prototype chain. 
+
+Btw, you can create your own object types.
+
 ## new instance
 to create a new instace of an object (=variable) use:
 
