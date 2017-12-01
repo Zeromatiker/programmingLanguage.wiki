@@ -10,7 +10,8 @@
     rewq := qwer
 
 
-## A space between two objects/vars/strings/numbers/... calls the concatenation operator
+## concatenation by space
+A space between two objects/vars/strings/numbers/... calls the concatenation operator
     
     a := "asdf" "fdsa" // == "asdffdsa"
     b := "1: " 42 ", 2: " (1,2,3) ", end" // == "1: 42, 2: (1,2,3), end"
