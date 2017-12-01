@@ -11,6 +11,6 @@
 * [[operator priority|operator priority]]
 [[if else|if else]]
 
-[[version|management]]
+[[version management|version management]]
 
 [[old ideas|old ideas]]
