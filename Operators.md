@@ -1,3 +1,4 @@
 see [[operator priority|operator priority]]
 
-[[..|double point]]
+Links to pages:
+* [[..|double point]]
