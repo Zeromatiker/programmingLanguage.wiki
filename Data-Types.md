@@ -1,6 +1,6 @@
-Here is a list of predefined object types
+Here is a list of predefined object types with short explanations and examples:
 
-## @Number
+### @Number
 Numbers like `0`, `1`, `42`, `-9000`, `0.1` con be written just like that. They are supported by all the main operators like `+`, `*`, ...
 
     x = 5 * 42 - 4 * 42
@@ -8,20 +8,20 @@ Numbers like `0`, `1`, `42`, `-9000`, `0.1` con be written just like that. They 
     z = (x-y)**2 / 42
     z == Number(42)
 
-## @String
+### @String
     str := "adsf"
 
-## @Char
+### @Char
     c := 'x'
 
-## @Boolean
+### @Boolean
 maybe just two predefined vars: `false := 0` and `true := 1`.
 
-## @Array / Tupel
+### @Array / Tupel
     a := 1,4,9,4,1
     asdf := ("yolo","swag","gemo")
 
-## [[@Set|Sets]]
+### [[@Set|Sets]]
 somehow like Object types
 
     allowedInput := {"yes","y","no","n"}
