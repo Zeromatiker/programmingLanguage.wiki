@@ -17,6 +17,5 @@
 ### [[Comments|Comments]]
 
 ### Other
-* [[if else|if else]]
 * [[version management|version management]]
 * [[old ideas|old ideas]]
