@@ -7,7 +7,7 @@ to create a new instace of an object (=variable) use:
     #newPerson := @Person("some name", 30, "some address")
     newPerson = @Person("new name", 31, "new address")
 
-to predefine the type of the new object, before it gets any value assigned use:
+to predefine the type of the new object, before it gets any value assigned, use:
 
     someNatNum@Number.N = 123
 
