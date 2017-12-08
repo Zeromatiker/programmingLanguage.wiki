@@ -1,3 +1,9 @@
+## `.` at the start for `this.`
+    someObj
+        .someAttr = 123
+        .x
+        .f = (x): .x**x
+
 ## concatenation by space
 A space between two objects/vars/strings/numbers/... calls the concatenation operator
     
