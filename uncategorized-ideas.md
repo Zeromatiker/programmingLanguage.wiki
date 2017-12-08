@@ -1,7 +1,7 @@
 ## `.` at the start for `this.`
     someObj
         .someAttr = 123
-        .x
+        .x = 42
         .f = (x): .x**x
 
 ## concatenation by space
