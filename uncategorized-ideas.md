@@ -1,3 +1,6 @@
+## only constant global vars
+this prevents functions from having different results because of changing global vars. 
+
 ## `.` at the start for `this.`
     someObj
         .someAttr = 123
