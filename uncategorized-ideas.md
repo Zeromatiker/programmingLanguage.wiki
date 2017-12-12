@@ -1,11 +1,13 @@
 ## only constant global vars
-this prevents functions from having different results because of changing global vars. 
+this prevents functions from having different results because of changing global vars. This affects all types of vars/objects (numbers/functions/...).
+
 
 ## `.` at the start for `this.`
     someObj
         .someAttr = 123
         .x = 42
         .f = (x): .x**x
+
 
 ## concatenation by space
 A space between two objects/vars/strings/numbers/... calls the concatenation operator
