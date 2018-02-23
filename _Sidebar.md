@@ -14,6 +14,7 @@
 
 ### [[Functions|Functions]]
 * [[Operators|Operators]]
+  * [[double point]]
 * [[operator priority|operator priority]]
 
 ### stuff
