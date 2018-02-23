@@ -2,6 +2,8 @@
 * [[uncategorized ideas|uncategorized ideas]]
 * [[todo|todo]]
 
+### [[Modules|Modules]]
+
 ### [[Objects|Objects]]
 * [[Data Types|Data Types]]
 * [[Variables|Variables]]
