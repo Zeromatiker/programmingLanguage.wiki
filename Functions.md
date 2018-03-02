@@ -31,18 +31,18 @@ A function is invoked like everywhere else.
 ## Operators as functions
 you can create (new) functions using existing operators
 
-    add = +
+    add := +
     result = add(1,2) // == 3
 
-    equals = ==
+    equals := ==
     result = equals(1,2) // false
 
-    addLife = +42
+    addLife := +42
     result = addLife(100) // == 142
 
-    over9000 = >9000
+    over9000 := >9000
     result = over9000(9001) // true
 
 or use operators as functions arguments
 
-    numbers = (0,1,2).map(+1) // (1,2,3)
+    numbers := (0,1,2).map(+1) // (1,2,3)
