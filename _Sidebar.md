@@ -5,22 +5,23 @@
 ### [[Modules]]
 * [[import]]
 
-### [[Objects|Objects]]
-* [[Data Types|Data Types]]
-* [[Variables|Variables]]
-* [[Char|Char]]
-* [[Set|Set]]
-* [[Array|Array]]
+### [[Objects]]
+* [[Data Types]]
+* [[Variables]]
+* [[Char]]
+* [[Set]]
+* [[Array]]
+* [[String]]
 
-### [[Functions|Functions]]
-* [[Operators|Operators]]
+### [[Functions]]
+* [[Operators]]
   * [[double point]]
-* [[operator priority|operator priority]]
+* [[operator priority]]
 
 ### stuff
-* [[if else|if else]]
-* [[Comments|Comments]]
+* [[if else]]
+* [[Comments]]
 
 ### Other
-* [[version management|version management]]
-* [[old ideas|old ideas]]
+* [[version management]]
+* [[old ideas]]
